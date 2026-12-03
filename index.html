@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#100b1c"><meta name="description" content="DIANA AI — استوديو صناعة الفيديو">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>DIANA AI</title>
+</head>
+<body>
+<header class="top"><div class="brand"><div class="logo">✦</div><div><b>DIANA AI</b><small>AI VIDEO STUDIO</small></div></div><span class="free">● الوضع المجاني</span></header>
+<main>
+<section class="hero"><p class="eyebrow">استوديو صناعة المحتوى الذكي</p><h1>حوّلي فكرتك إلى <span>فيديو</span></h1><p class="sub">اكتبي الفكرة، جهّزي المشاهد، ثم اصنعي فيديوك بخطوات بسيطة.</p></section>
+<nav class="tabs"><button class="tab active" data-tab="create">إنشاء فيديو</button><button class="tab" data-tab="library">مشاريعي</button><button class="tab" data-tab="about">حول التطبيق</button></nav>
+<section id="create" class="panel">
+<div class="section-title"><span>01</span><div><h2>فكرة الفيديو</h2><p>أخبرينا ماذا تريدين أن تصنعي</p></div></div>
+<label>الفكرة أو الموضوع<textarea id="idea" rows="3" placeholder="مثال: خمس أدوات ذكاء اصطناعي مجانية ستغيّر طريقة عملك..."></textarea></label>
+<div class="grid">
+<label>نوع المحتوى<select id="category"><option>تقني وتعليمي</option><option>سفر وسياحة</option><option>وثائقي</option><option>أطفال</option><option>إعلان منتج</option><option>قصصي</option><option>رياضي</option><option>عام</option></select></label>
+<label>اللغة<select id="language"><option value="ar">العربية</option><option value="en">English</option></select></label>
+<label>المدة<select id="duration"><option value="1">قصير — دقيقة</option><option value="3">3 دقائق</option><option value="5">5 دقائق</option><option value="8">8 دقائق</option></select></label>
+<label>المقاس<select id="aspect"><option>16:9</option><option>9:16</option><option>1:1</option><option>4:5</option></select></label>
+</div>
+<button class="primary" id="scriptBtn">✦ إنشاء السيناريو والمشاهد</button>
+<div id="scriptResult" class="result hidden"><div class="result-head"><h3>مسودة السيناريو</h3><button class="ghost" id="copyScript">نسخ النص</button></div><div id="scenes"></div><p class="notice" id="notice"></p></div>
+<div class="section-title space"><span>02</span><div><h2>مواد الفيديو</h2><p>ارفعي صور المشاهد بالترتيب</p></div></div>
+<label class="upload"><input id="images" type="file" accept="image/png,image/jpeg,image/webp" multiple><span class="upload-icon">＋</span><b>اختيار الصور</b><small>JPG / PNG / WebP — حتى 40 صورة</small></label><div id="imageList" class="file-list"></div>
+<label class="upload compact"><input id="audio" type="file" accept="audio/*"><span class="upload-icon">♫</span><b>إضافة موسيقى أو تعليق صوتي (اختياري)</b><small>استخدمي صوتاً تملكين حق استخدامه</small></label><div id="audioName" class="muted"></div>
+<div class="section-title space"><span>03</span><div><h2>إنتاج الفيديو</h2><p>تصدير عرض صور متحرك بصيغة MP4</p></div></div>
+<label>مدة ظهور كل صورة<select id="seconds"><option value="3">3 ثوانٍ</option><option value="4" selected>4 ثوانٍ</option><option value="5">5 ثوانٍ</option><option value="7">7 ثوانٍ</option></select></label>
+<button class="primary" id="renderBtn">▶ إنشاء الفيديو MP4</button><p id="status" class="status"></p>
+</section>
+<section id="library" class="panel hidden"><h2>مشاريعي المحفوظة</h2><p class="muted">تُحفظ مسودات الأفكار على هذا الجهاز فقط.</p><div id="projects"></div></section>
+<section id="about" class="panel hidden"><h2>عن DIANA AI</h2><p>نسخة أولية مجانية المصدر لإنشاء مسودات الفيديو وتصدير عروض صور إلى MP4. لا توجد اشتراكات أو خدمات مدفوعة مفعّلة.</p><p class="notice">تنبيه: إنشاء السيناريو في هذه النسخة يعتمد على قوالب محلية، وليس نموذج ذكاء اصطناعي متصلاً. توليد الفيديوهات الحقيقية من النص وإنتاج الأصوات آلياً مراحل تطوير لاحقة.</p><p id="health">التحقق من الخادم...</p></section>
+</main>
+<footer>DIANA AI © 2026 <span>اصنعي قصتك بطريقتك</span></footer>
+<script src="app.js"></script>
+</body></html>
